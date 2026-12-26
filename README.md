@@ -1,6 +1,13 @@
-# Laboratorio 2 - [KernelOps.dev](https://kernelops.dev)
+# Contenerización de Aplicación Web con Docker y Nginx
 
-En este laboratorio exploraremos Dockerizar una Web App simple con Nginx y subirla a Docker Hub.
+Proyecto práctico publicado en **[KernelOps.dev](https://kernelops.dev/)** sobre empaquetado de una aplicación web estática con **Docker**, configuración personalizada de **Nginx** (`default.conf`) y publicación con **versionado semántico** en Docker Hub.
 
-Mas informacion sobre esta practica [aqui!](http://kernelops.dev/proyectos/laboratorio2/)
+## Qué cubre este repositorio
 
+- Construcción de imagen ligera con `Dockerfile` y `.dockerignore`.
+- Configuración de servidor web Nginx para contenido estático.
+- Etiquetado semántico y publicación de artefactos en registro de contenedores.
+
+## Artículo completo paso a paso
+
+Lee la guía detallada en [kernelops.dev/post/laboratorio2](https://kernelops.dev/post/laboratorio2/).
